@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Phone, Mail, Globe, Menu, X, ArrowUpRight, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png.asset.json";
+import logoFooter from "@/assets/logo-footer.png.asset.json";
 import { centre, primaryNav, secondaryNav, domains, locales } from "@/lib/content";
 
 export function SiteHeader() {
@@ -101,7 +102,7 @@ export function SiteFooter() {
         <div className="footer-grid">
           <div>
             <Link to="/">
-              <img className="footer-logo" src={logo.url} alt="AL-HAKIM CENTER" loading="lazy" />
+              <img className="footer-logo" src={logoFooter.url} alt="AL-HAKIM CENTER" loading="lazy" />
             </Link>
             <p className="mt-5">
               Apprenez aujourd’hui.

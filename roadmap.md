@@ -8,4 +8,5 @@
 - [x] Rendre le formulaire de contact opérationnel avec consentement, validation et vérification anti-robot ; confirmer une demande réellement enregistrée.
 - [x] Vérifier la navigation, les formulaires, toutes les images et l’affichage mobile ; 12 tests réussis.
 - [x] Compléter les programmes, durées et informations de certificat vérifiables à partir des affiches ; distinguer les sessions passées et les conditions à confirmer.
+- [ ] Optimiser toutes les pages pour smartphones et tablettes : navigation, grilles, formulaires, images, boutons et absence de débordement.
 - [ ] Finaliser le formulaire de préinscription et l’accès privé à l’administration : en attente des champs originaux et de l’accès administratif autorisé.

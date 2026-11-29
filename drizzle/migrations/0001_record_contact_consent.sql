@@ -1,0 +1,1 @@
+ALTER TABLE public.contact_requests ADD COLUMN consent boolean NOT NULL DEFAULT false;

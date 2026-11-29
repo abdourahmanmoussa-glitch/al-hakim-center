@@ -1,0 +1,11 @@
+# Refonte AL-HAKIM CENTER
+- [x] Extraire les formations et les thèmes des affiches ; ajouter dix formations et la gestion des projets aux huit visibles dans la vidéo.
+- [x] Examiner la vidéo et les captures fournies ; intégrer les textes et les huit formations visibles.
+- [x] Ajouter les nouvelles photos réelles, le calendrier et les illustrations d’actualités ; réutiliser les affiches identiques et traiter les captures comme références.
+- [x] Créer l’identité visuelle, la navigation et toutes les pages demandées.
+- [x] Intégrer le logo et les visuels fournis ; améliorer la photographie principale.
+- [x] Proposer le catalogue vérifiable, les filtres par domaine et niveau et les pages programme.
+- [x] Rendre le formulaire de contact opérationnel avec consentement, validation et vérification anti-robot ; confirmer une demande réellement enregistrée.
+- [x] Vérifier la navigation, les formulaires, toutes les images et l’affichage mobile ; 12 tests réussis.
+- [x] Compléter les programmes, durées et informations de certificat vérifiables à partir des affiches ; distinguer les sessions passées et les conditions à confirmer.
+- [ ] Finaliser le formulaire de préinscription et l’accès privé à l’administration : en attente des champs originaux et de l’accès administratif autorisé.

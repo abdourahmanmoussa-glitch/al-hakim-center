@@ -9,6 +9,10 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        pink: "bg-brand-pink text-on-dark hover:bg-brand-pink/90 shadow-sm",
+        hero: "border border-on-dark/50 bg-transparent text-on-dark hover:bg-on-dark/10",
+        filter:
+          "border border-border bg-background text-muted-foreground hover:border-primary hover:text-primary data-[active=true]:bg-primary data-[active=true]:text-primary-foreground data-[active=true]:border-primary",
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
@@ -20,7 +24,7 @@ const buttonVariants = cva(
       size: {
         default: "h-9 px-4 py-2",
         sm: "h-8 rounded-md px-3 text-xs",
-        lg: "h-10 rounded-md px-8",
+        lg: "min-h-12 h-auto rounded-md px-6 py-3 whitespace-normal text-center",
         icon: "h-9 w-9",
       },
     },

@@ -10,33 +10,237 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdministrationRouteImport } from './routes/administration'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as BusinessesRouteImport } from './routes/businesses'
+import { Route as CertificationsRouteImport } from './routes/certifications'
+import { Route as CompetencesRouteImport } from './routes/competences'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CoursesRouteImport } from './routes/courses'
+import { Route as EntreprisesRouteImport } from './routes/entreprises'
+import { Route as FormationsRouteImport } from './routes/formations'
+import { Route as LeCentreRouteImport } from './routes/le-centre'
+import { Route as PreinscriptionRouteImport } from './routes/preinscription'
+import { Route as SkillAssessmentRouteImport } from './routes/skill-assessment'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as FormationsIndexRouteImport } from './routes/formations.index'
+import { Route as FormationsSlugRouteImport } from './routes/formations.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdministrationRoute = AdministrationRouteImport.update({
+  id: '/administration',
+  path: '/administration',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BusinessesRoute = BusinessesRouteImport.update({
+  id: '/businesses',
+  path: '/businesses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CertificationsRoute = CertificationsRouteImport.update({
+  id: '/certifications',
+  path: '/certifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompetencesRoute = CompetencesRouteImport.update({
+  id: '/competences',
+  path: '/competences',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesRoute = CoursesRouteImport.update({
+  id: '/courses',
+  path: '/courses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EntreprisesRoute = EntreprisesRouteImport.update({
+  id: '/entreprises',
+  path: '/entreprises',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationsRoute = FormationsRouteImport.update({
+  id: '/formations',
+  path: '/formations',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LeCentreRoute = LeCentreRouteImport.update({
+  id: '/le-centre',
+  path: '/le-centre',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PreinscriptionRoute = PreinscriptionRouteImport.update({
+  id: '/preinscription',
+  path: '/preinscription',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SkillAssessmentRoute = SkillAssessmentRouteImport.update({
+  id: '/skill-assessment',
+  path: '/skill-assessment',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => BlogRoute,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => BlogRoute,
+} as any)
+const FormationsIndexRoute = FormationsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => FormationsRoute,
+} as any)
+const FormationsSlugRoute = FormationsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => FormationsRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/administration': typeof AdministrationRoute
+  '/blog': typeof BlogRouteWithChildren
+  '/businesses': typeof BusinessesRoute
+  '/certifications': typeof CertificationsRoute
+  '/competences': typeof CompetencesRoute
+  '/contact': typeof ContactRoute
+  '/courses': typeof CoursesRoute
+  '/entreprises': typeof EntreprisesRoute
+  '/formations': typeof FormationsRouteWithChildren
+  '/le-centre': typeof LeCentreRoute
+  '/preinscription': typeof PreinscriptionRoute
+  '/skill-assessment': typeof SkillAssessmentRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/formations/$slug': typeof FormationsSlugRoute
+  '/blog/': typeof BlogIndexRoute
+  '/formations/': typeof FormationsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/administration': typeof AdministrationRoute
+  '/businesses': typeof BusinessesRoute
+  '/certifications': typeof CertificationsRoute
+  '/competences': typeof CompetencesRoute
+  '/contact': typeof ContactRoute
+  '/courses': typeof CoursesRoute
+  '/entreprises': typeof EntreprisesRoute
+  '/le-centre': typeof LeCentreRoute
+  '/preinscription': typeof PreinscriptionRoute
+  '/skill-assessment': typeof SkillAssessmentRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/formations/$slug': typeof FormationsSlugRoute
+  '/blog': typeof BlogIndexRoute
+  '/formations': typeof FormationsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/administration': typeof AdministrationRoute
+  '/blog': typeof BlogRouteWithChildren
+  '/businesses': typeof BusinessesRoute
+  '/certifications': typeof CertificationsRoute
+  '/competences': typeof CompetencesRoute
+  '/contact': typeof ContactRoute
+  '/courses': typeof CoursesRoute
+  '/entreprises': typeof EntreprisesRoute
+  '/formations': typeof FormationsRouteWithChildren
+  '/le-centre': typeof LeCentreRoute
+  '/preinscription': typeof PreinscriptionRoute
+  '/skill-assessment': typeof SkillAssessmentRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/formations/$slug': typeof FormationsSlugRoute
+  '/blog/': typeof BlogIndexRoute
+  '/formations/': typeof FormationsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/administration'
+    | '/blog'
+    | '/businesses'
+    | '/certifications'
+    | '/competences'
+    | '/contact'
+    | '/courses'
+    | '/entreprises'
+    | '/formations'
+    | '/le-centre'
+    | '/preinscription'
+    | '/skill-assessment'
+    | '/blog/$slug'
+    | '/formations/$slug'
+    | '/blog/'
+    | '/formations/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/administration'
+    | '/businesses'
+    | '/certifications'
+    | '/competences'
+    | '/contact'
+    | '/courses'
+    | '/entreprises'
+    | '/le-centre'
+    | '/preinscription'
+    | '/skill-assessment'
+    | '/blog/$slug'
+    | '/formations/$slug'
+    | '/blog'
+    | '/formations'
+  id:
+    | '__root__'
+    | '/'
+    | '/administration'
+    | '/blog'
+    | '/businesses'
+    | '/certifications'
+    | '/competences'
+    | '/contact'
+    | '/courses'
+    | '/entreprises'
+    | '/formations'
+    | '/le-centre'
+    | '/preinscription'
+    | '/skill-assessment'
+    | '/blog/$slug'
+    | '/formations/$slug'
+    | '/blog/'
+    | '/formations/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdministrationRoute: typeof AdministrationRoute
+  BlogRoute: typeof BlogRouteWithChildren
+  BusinessesRoute: typeof BusinessesRoute
+  CertificationsRoute: typeof CertificationsRoute
+  CompetencesRoute: typeof CompetencesRoute
+  ContactRoute: typeof ContactRoute
+  CoursesRoute: typeof CoursesRoute
+  EntreprisesRoute: typeof EntreprisesRoute
+  FormationsRoute: typeof FormationsRouteWithChildren
+  LeCentreRoute: typeof LeCentreRoute
+  PreinscriptionRoute: typeof PreinscriptionRoute
+  SkillAssessmentRoute: typeof SkillAssessmentRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +252,161 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/administration': {
+      id: '/administration'
+      path: '/administration'
+      fullPath: '/administration'
+      preLoaderRoute: typeof AdministrationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/businesses': {
+      id: '/businesses'
+      path: '/businesses'
+      fullPath: '/businesses'
+      preLoaderRoute: typeof BusinessesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/certifications': {
+      id: '/certifications'
+      path: '/certifications'
+      fullPath: '/certifications'
+      preLoaderRoute: typeof CertificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/competences': {
+      id: '/competences'
+      path: '/competences'
+      fullPath: '/competences'
+      preLoaderRoute: typeof CompetencesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses': {
+      id: '/courses'
+      path: '/courses'
+      fullPath: '/courses'
+      preLoaderRoute: typeof CoursesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/entreprises': {
+      id: '/entreprises'
+      path: '/entreprises'
+      fullPath: '/entreprises'
+      preLoaderRoute: typeof EntreprisesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formations': {
+      id: '/formations'
+      path: '/formations'
+      fullPath: '/formations'
+      preLoaderRoute: typeof FormationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/le-centre': {
+      id: '/le-centre'
+      path: '/le-centre'
+      fullPath: '/le-centre'
+      preLoaderRoute: typeof LeCentreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/preinscription': {
+      id: '/preinscription'
+      path: '/preinscription'
+      fullPath: '/preinscription'
+      preLoaderRoute: typeof PreinscriptionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/skill-assessment': {
+      id: '/skill-assessment'
+      path: '/skill-assessment'
+      fullPath: '/skill-assessment'
+      preLoaderRoute: typeof SkillAssessmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof BlogRoute
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof BlogRoute
+    }
+    '/formations/': {
+      id: '/formations/'
+      path: '/'
+      fullPath: '/formations/'
+      preLoaderRoute: typeof FormationsIndexRouteImport
+      parentRoute: typeof FormationsRoute
+    }
+    '/formations/$slug': {
+      id: '/formations/$slug'
+      path: '/$slug'
+      fullPath: '/formations/$slug'
+      preLoaderRoute: typeof FormationsSlugRouteImport
+      parentRoute: typeof FormationsRoute
+    }
   }
 }
 
+interface BlogRouteChildren {
+  BlogSlugRoute: typeof BlogSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
+}
+
+const BlogRouteChildren: BlogRouteChildren = {
+  BlogSlugRoute: BlogSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
+}
+
+const BlogRouteWithChildren = BlogRoute._addFileChildren(BlogRouteChildren)
+
+interface FormationsRouteChildren {
+  FormationsSlugRoute: typeof FormationsSlugRoute
+  FormationsIndexRoute: typeof FormationsIndexRoute
+}
+
+const FormationsRouteChildren: FormationsRouteChildren = {
+  FormationsSlugRoute: FormationsSlugRoute,
+  FormationsIndexRoute: FormationsIndexRoute,
+}
+
+const FormationsRouteWithChildren = FormationsRoute._addFileChildren(
+  FormationsRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdministrationRoute: AdministrationRoute,
+  BlogRoute: BlogRouteWithChildren,
+  BusinessesRoute: BusinessesRoute,
+  CertificationsRoute: CertificationsRoute,
+  CompetencesRoute: CompetencesRoute,
+  ContactRoute: ContactRoute,
+  CoursesRoute: CoursesRoute,
+  EntreprisesRoute: EntreprisesRoute,
+  FormationsRoute: FormationsRouteWithChildren,
+  LeCentreRoute: LeCentreRoute,
+  PreinscriptionRoute: PreinscriptionRoute,
+  SkillAssessmentRoute: SkillAssessmentRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

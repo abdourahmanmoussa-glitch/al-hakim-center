@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep institutional content, verified courses and supplied publications in a browser-safe content module; missing source facts stay absent to prevent fabricated catalog data.
+- Use a shared site shell around the root Outlet and a dedicated file route for every public navigation destination, with leaf-specific metadata for independent discovery.
+- Contact intake uses a validated public server function and a private service-role-only table; public visitors must never read or modify stored inquiries.
+- Keep translation availability explicit in the content configuration and disable unsupported locales until approved translations exist.
+- Treat uploaded site screenshots as reference sources, not gallery images; extract relevant article illustrations and use supplied real photographs in the centre gallery to avoid embedding browser chrome.
+- Store poster-derived programme topics with their source asset and show advertised past sessions as historical; never transfer a course-specific fee or schedule to other courses.
